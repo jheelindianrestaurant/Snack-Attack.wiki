@@ -31,5 +31,5 @@ No Indian snack adventure is complete without a touch of sweetness, and gulab ja
 * Soaked in fragrant sugar syrup for a burst of sweetness
 * A delightful way to end your Indian snack journey
 
-When it comes to satisfying your cravings for authentic Indian snacks in Baulkham Hills, look no further than [indian takeaway baulkham hills](https://jheel.com.au/). From the crunchy goodness of samosas to the fiery kick of pakoras, the comforting warmth of masala chai to the sweet temptation of gulab jamun, there's something for every palate. Indulge in these mouthwatering treats and experience the flavours of India right in your neighbourhood.
+When it comes to satisfying your cravings for authentic Indian snacks in Baulkham Hills, look no further than [Indian takeaway Baulkham Hills](https://jheel.com.au/). From the crunchy goodness of samosas to the fiery kick of pakoras, the comforting warmth of masala chai to the sweet temptation of gulab jamun, there's something for every palate. Indulge in these mouthwatering treats and experience the flavours of India right in your neighbourhood.
 
